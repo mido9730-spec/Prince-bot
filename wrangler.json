@@ -3,5 +3,12 @@
   "main": "worker.js",
   "compatibility_date": "2026-01-01",
   "workers_dev": true,
-  "keep_vars": true
+  "keep_vars": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "prince-memory",
+      "database_id": "96be38ec-fcb8-4a42-aafd-97796c6a9889"
+    }
+  ]
 }
